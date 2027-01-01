@@ -1,1 +1,8 @@
-{"versionCode": 136, "versionName": "2.9.77", "apkUrl": "https://github.com/fboy-cmd/razistreams-updates/releases/download/v2.9.77/RaziStreams-release.apk", "sha256": "0f28bf48dff5a686fe96a3261cc94887a0d54e954aca2fc4cd95aef9e82967da", "changelog": "RaziStreams 2.9.77", "mandatory": false}
+{
+  "versionCode": 136,
+  "versionName": "2.9.77",
+  "apkUrl": "https://github.com/fboy-cmd/razistreams-updates/releases/download/v2.9.77/RaziStreams-release.apk",
+  "sha256": "0f28bf48dff5a686fe96a3261cc94887a0d54e954aca2fc4cd95aef9e82967da",
+  "changelog": "RaziStreams 2.9.77 (latest)",
+  "mandatory": false
+}
